@@ -1,0 +1,8 @@
+{
+  "domains": ["example.com", "*.example.net"],
+  "cidrs": ["192.0.2.0/24", "203.0.113.10"],
+  "exclusions": ["bad.example.com", "198.51.100.0/24"],
+  "allowed_verbs": ["scan", "review"],
+  "windows": [{"start": "09:00", "end": "17:00"}],
+  "required_labels": ["engagement-42"]
+}
